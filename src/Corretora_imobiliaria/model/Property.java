@@ -1,5 +1,7 @@
 package Corretora_imobiliaria.model;
 
+import Corretora_imobiliaria.exception.InvalidValueException;
+
 public abstract class Property {
 
     protected String address;

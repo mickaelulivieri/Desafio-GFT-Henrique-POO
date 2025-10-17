@@ -1,4 +1,4 @@
-package Corretora_imobiliaria.model;
+package Corretora_imobiliaria.exception;
 
 public class InvalidValueException extends RuntimeException {
     public InvalidValueException(String message) {

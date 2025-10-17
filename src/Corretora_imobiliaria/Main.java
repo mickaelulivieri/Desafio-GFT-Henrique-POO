@@ -1,5 +1,5 @@
 package Corretora_imobiliaria;
-import Corretora_imobiliaria.model.InvalidValueException;
+import Corretora_imobiliaria.exception.InvalidValueException;
 import Corretora_imobiliaria.model.*;
 import java.util.ArrayList;
 import java.util.List;
